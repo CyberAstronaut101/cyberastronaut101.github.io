@@ -63,15 +63,15 @@ v2 put a sidecar on the existing plate screws, rounded the window tops, and adde
 
 ### v3: ports down, print it
 
-v3 flipped the modem ports down and added a jack cover so cords drop into a coil under the unit. Cap got real snap tabs. This is the round that left the printer and went on the wall.
+v3 flipped the modem ports down and added a jack cover so cords drop into a coil under the unit. Cap got real snap tabs.
 
 | On-wall | X-ray |
 | :---: | :---: |
 | {{< figure src="media/v3/gigapoint_guard_v3_onwall_front.png" alt="v3 on-wall front" caption="v3 on-wall" >}} | {{< figure src="media/v3/gigapoint_guard_v3_onwall_xray.png" alt="v3 x-ray" caption="v3 x-ray" >}} |
 
-### Later pass (not on the wall)
+### Final Output
 
-There is a later design sitting in source: shorter cable path, rail moved onto the cap. I have not committed the living-room wall to it.
+Shifted the sidecar up for wire pathing and happy enough with this to call it good for now.
 
 | On-wall | X-ray |
 | :---: | :---: |
@@ -79,7 +79,7 @@ There is a later design sitting in source: shorter cable path, rail moved onto t
 
 ## On the wall
 
-Gray sparkle filament, same two plate screws, no new holes. LEDs stay readable through the face. Cable drops out the bottom and runs the baseboard. Sidecar hangs left; lower bay carries a small raised mark. Functional only.
+Hour and a half later, same two plate screws, no new holes. LEDs stay readable through the face. Cable drops out the bottom. By all means this is good enough to protect from any unplanned network outages at home!
 
 {{< figure
     src="media/install/assembly-on-wall.jpg"
@@ -87,7 +87,6 @@ Gray sparkle filament, same two plate screws, no new holes. LEDs stay readable t
     caption="Hung: sleeve, sidecar left, cable down the baseboard."
 >}}
 
-Before the modem went on, plate-side only. White dual-jack insert stays put. Vertical channel on the right is the hanger rail.
 
 {{< figure
     src="media/install/mount-on-wall.jpg"
@@ -118,8 +117,4 @@ shasum -a 256 gigapoint-guard-v3.zip    # macOS
 Get-FileHash gigapoint-guard-v3.zip     # Windows PowerShell (SHA-256 by default)
 ```
 
-Measure your modem and wall plate before printing. The clearances are tuned to my printer.
-
-## Related
-
-Same measurement pain is why I want a hand-tracked design bench next (Leap Motion + video). That post is still in the draft pile.
+Measure your modem and wall plate before printing. The clearances are tuned to my printer. Theorietically just pull the zip, validate the hash, review the contents first and then feed to your clanker (or dont review, YOLO if you live on that side of the fence).
