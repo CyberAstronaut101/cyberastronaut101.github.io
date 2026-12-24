@@ -99,7 +99,24 @@ Before the modem went on, plate-side only. White dual-jack insert stays put. Ver
 
 The v3 pack is what is on the wall: OpenSCAD source, the on-wall scene, and the four STLs (mount, cover, sleeve, cap).
 
-[Download gigapoint-guard-v3.zip](files/gigapoint-guard-v3.zip) (about 50 KB)
+[Download gigapoint-guard-v3.zip](files/gigapoint-guard-v3.zip) (53,165 bytes)
+
+SHA-256:
+
+```text
+f1cb5762b2f56cca51057cf6badf78294a9c22e7e282717111c7906edc60e19b
+```
+
+To check the download is intact, hash it and compare against the line above:
+
+```bash
+sha256sum gigapoint-guard-v3.zip        # Linux
+shasum -a 256 gigapoint-guard-v3.zip    # macOS
+```
+
+```powershell
+Get-FileHash gigapoint-guard-v3.zip     # Windows PowerShell (SHA-256 by default)
+```
 
 Measure your modem and wall plate before printing. The clearances are tuned to my printer.
 
