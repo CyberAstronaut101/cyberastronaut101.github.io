@@ -117,4 +117,4 @@ shasum -a 256 gigapoint-guard-v3.zip    # macOS
 Get-FileHash gigapoint-guard-v3.zip     # Windows PowerShell (SHA-256 by default)
 ```
 
-Measure your modem and wall plate before printing. The clearances are tuned to my printer. Theorietically just pull the zip, validate the hash, review the contents first and then feed to your clanker (or dont review, YOLO if you live on that side of the fence).
+Measure your modem and wall plate before printing. The clearances are tuned to my printer. Theoretically just pull the zip, validate the hash, review the contents first and then feed to your clanker (or don't review, YOLO if you live on that side of the fence).
